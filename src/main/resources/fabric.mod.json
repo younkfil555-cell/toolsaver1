@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "toolsaver",
+  "version": "${version}",
+  "name": "Tool Saver",
+  "description": "يشيل الأداة من يدك قبل ما تنكسر",
+  "environment": "client",
+  "entrypoints": { "client": ["com.toolsaver.ToolSaver"], "modmenu": ["com.toolsaver.ModMenuIntegration"] },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
